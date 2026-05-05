@@ -1,0 +1,18 @@
+#enumerate function
+nums = [5, 10, 15]
+for idx,val in enumerate(nums):
+    print(idx,val)
+
+#map and lambda fxn
+newlist=list(map(lambda x:x*2,nums))
+print(newlist)
+
+#for in place changes
+nums=[x*2 for x in nums]
+print(nums)
+
+
+#join fxn
+email=['aksjs@gmail','.com']
+new=','.join(email)
+print(new);
